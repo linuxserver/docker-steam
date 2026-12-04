@@ -146,6 +146,7 @@ init_diagram: |
   "steam:latest" <- Base Images
 # changelog
 changelogs:
+  - {date: "04.12.26:", desc: "Changes for Selkies 2.3.0 and built in window manager."}
   - {date: "12.09.26:", desc: "Make seccomp and apparmor unconfined optional with proot-bwrap."}
   - {date: "04.02.26:", desc: "Add ProtonUp Qt for runtime management and umu-run for custom auto game launching."}
   - {date: "17.01.26:", desc: "Document Nvidia support."}

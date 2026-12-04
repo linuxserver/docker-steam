@@ -2,7 +2,7 @@
 
 # 64 and 32 bit input interposers and fake udev for gamepads
 STEAM_PRELOAD="/usr/lib/selkies_input_interposer.so:/usr/lib/libudev.so.1.0.0-fake:/usr/lib/selkies_input_interposer_32.so:/usr/lib/libudev.so.1.0.0-fake_32"
-PROOT_BWRAP="${HOME}/.local/bin/proot-bwrap"
+PROOT_BWRAP="${HOME}/.local/bin/bwrap"
 STEAM_ARGS=()
 TERMINAL=xterm
 
@@ -13,7 +13,7 @@ if [ "${PIXELFLUX_WAYLAND,,}" == "true" ]; then
 fi
 
 bwrap_works() {
-  env -u LD_PRELOAD bwrap \
+  env -u LD_PRELOAD /usr/bin/bwrap \
     --ro-bind / / \
     --dev /dev \
     --proc /proc \
@@ -25,7 +25,7 @@ if bwrap_works; then
   echo "wrapped-steam: user namespaces are available, using bubblewrap"
   unset BWRAP
 else
-  echo "wrapped-steam: user namespaces are not available, falling back to proot-bwrap"
+  echo "wrapped-steam: user namespaces are not available, falling back to proot as bwrap"
   echo "wrapped-steam: pass --security-opt seccomp=unconfined (and apparmor=unconfined on Debian/Ubuntu hosts) to use bubblewrap"
   export BWRAP="${BWRAP:-${PROOT_BWRAP}}"
   if [ ! -x "${BWRAP}" ]; then
