@@ -399,6 +399,7 @@ Once registered you can define the dockerfile to use with `-f Dockerfile.aarch64
 
 ## Versions
 
+* **04.12.26:** - Changes for Selkies 2.3.0 and built in window manager.
 * **12.09.26:** - Make seccomp and apparmor unconfined optional with proot-bwrap.
 * **04.02.26:** - Add ProtonUp Qt for runtime management and umu-run for custom auto game launching.
 * **17.01.26:** - Document Nvidia support.
