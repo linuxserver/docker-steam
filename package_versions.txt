@@ -627,7 +627,7 @@ steam                           2.0.0a1                               python
 steam-launcher                  1:1.0.0.87                            deb                     
 steam-libs                      1:1.0.0.83~ds-3                       deb     (+1 duplicate)  
 steam-libs-i386                 1:1.0.0.83~ds-3                       deb                     
-sudo                            1.9.16p2-3+deb13u5                    deb                     
+sudo                            1.9.16p2-3+deb13u9                    deb                     
 systemd                         257.13-1~deb13u1                      deb                     
 systemd-cryptsetup              257.13-1~deb13u1                      deb                     
 systemd-sysv                    257.13-1~deb13u1                      deb                     
